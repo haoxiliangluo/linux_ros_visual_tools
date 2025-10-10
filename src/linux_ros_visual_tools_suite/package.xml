@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>linux_ros_visual_tools_suite</name>
+  <version>0.1.0</version>
+  <description>Modular Qt5 suite integrating system, serial, ROS, and visualization tools with process/thread isolation.</description>
+  <maintainer email="hao@example.com">hao</maintainer>
+  <license>BSD</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>roscpp</build_depend>
+  <build_depend>qtbase5-dev</build_depend>
+  <build_depend>libqt5serialport5-dev</build_depend>
+  <exec_depend>roscpp</exec_depend>
+  <exec_depend>qtbase5-dev</exec_depend>
+  <exec_depend>libqt5serialport5-dev</exec_depend>
+</package>
