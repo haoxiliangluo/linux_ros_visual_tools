@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# linux_ros_tool
-no
-=======
 # SysROS 工具
 
 一个基于 Qt5 Widgets 的轻量桌面工具，集成：
@@ -43,4 +39,3 @@ make -j$(nproc)
 - 集成 rosnode/rosparam 列表与操作
 - 订阅 / 可视化部分主题（通过 Qt + image_transport 或嵌入 rviz）
 - 保存/载入会话配置
->>>>>>> chore: initial import of linux_ros_visual_tools (exclude build/devel)
